@@ -53,6 +53,9 @@
   <bookmark href="https://ara-app.eu/home" id="462">
     <title>araApp</title>
   </bookmark>
+  <bookmark href="https://iptv.community/" id="369">
+    <title>IPTV Community</title>
+  </bookmark>
   <bookmark href="https://www.global66.com/" id="486">
     <title>Global66</title>
   </bookmark>
@@ -872,9 +875,6 @@
       <title>Chin Chin Weinverkostung</title>
     </bookmark>
   </folder>
-  <bookmark href="https://skili.berlin/curso-en-espanol" id="103">
-    <title>Motorbootführerschein</title>
-  </bookmark>
   <folder id="97">
     <title>Ärtze</title>
     <bookmark href="https://www.jameda.de/" id="271">
@@ -1019,9 +1019,6 @@
       <title>Deutschlandfunk Kultur</title>
     </bookmark>
   </folder>
-  <bookmark href="https://iptv.community/" id="369">
-    <title>IPTV Community</title>
-  </bookmark>
   <folder id="99">
     <title>Beratung</title>
     <bookmark href="https://www.sympat.me/" id="302">
@@ -1046,12 +1043,6 @@
       <title>WISO Steuer</title>
     </bookmark>
   </folder>
-  <bookmark href="https://www.vhs-berlin.de/" id="375">
-    <title>vhs berlin</title>
-  </bookmark>
-  <bookmark href="https://www.stromnetz.berlin/en/" id="101">
-    <title>Stromnetz Berlin</title>
-  </bookmark>
   <folder id="465">
     <title>Rechtschutz</title>
     <bookmark href="https://dka-kanzlei.de/index.php" id="463">
@@ -1061,8 +1052,11 @@
       <title>MEINRECHT</title>
     </bookmark>
   </folder>
-  <bookmark href="https://www.bwb.de/de/analysedaten-nach-postleitzahlen.php?PLZ=12555&amp;send=Suche+starten" id="102">
-    <title>Wasserbetriebe Analysedaten</title>
+  <bookmark href="https://www.vhs-berlin.de/" id="375">
+    <title>vhs berlin</title>
+  </bookmark>
+  <bookmark href="https://skili.berlin/curso-en-espanol" id="103">
+    <title>Motorbootführerschein</title>
   </bookmark>
 </folder>
 </xbel>
